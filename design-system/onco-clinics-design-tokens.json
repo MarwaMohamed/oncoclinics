@@ -1,0 +1,356 @@
+{
+  "meta": {
+    "name": "Onco Clinics Design System",
+    "version": "1.0.0",
+    "description": "Figma-ready design tokens for Onco Clinics homepage",
+    "figmaCompatible": true
+  },
+  "colors": {
+    "primary": {
+      "cyan": {
+        "value": "#2ABFBF",
+        "description": "Primary brand color - overlines, highlights, icons, active states, card accents",
+        "figmaStyle": "Primary/Cyan"
+      },
+      "cyan-dark": {
+        "value": "#1FA8A8",
+        "description": "Cyan hover state",
+        "figmaStyle": "Primary/Cyan Dark"
+      },
+      "cyan-light": {
+        "value": "#7DD8D8",
+        "description": "Stats, light accents, hero highlights",
+        "figmaStyle": "Primary/Cyan Light"
+      },
+      "cyan-wash": {
+        "value": "#E0F5F5",
+        "description": "Icon backgrounds, card hover borders, accordion highlights",
+        "figmaStyle": "Primary/Cyan Wash"
+      }
+    },
+    "cta": {
+      "navy": {
+        "value": "#6B3FA0",
+        "description": "CTA buttons, navbar CTA, form submit, newsletter subscribe",
+        "figmaStyle": "CTA/Navy"
+      },
+      "navy-hover": {
+        "value": "#5A3488",
+        "description": "CTA hover state",
+        "figmaStyle": "CTA/Navy Hover"
+      },
+      "navy-light": {
+        "value": "#9B7EC8",
+        "description": "Supporting purple for gradients",
+        "figmaStyle": "CTA/Navy Light"
+      }
+    },
+    "secondary": {
+      "purple-light": {
+        "value": "#C4B0DC",
+        "description": "Supporting color only - borders, dividers",
+        "figmaStyle": "Secondary/Purple Light"
+      },
+      "purple-wash": {
+        "value": "#E8DCEF",
+        "description": "Supporting color only - outline button hover",
+        "figmaStyle": "Secondary/Purple Wash"
+      }
+    },
+    "accent": {
+      "indigo": {
+        "value": "#6B6EA8",
+        "description": "Tertiary accent for icons, tags, badges",
+        "figmaStyle": "Accent/Indigo"
+      },
+      "indigo-light": {
+        "value": "#9A9DC8",
+        "description": "Indigo tint for backgrounds",
+        "figmaStyle": "Accent/Indigo Light"
+      },
+      "indigo-wash": {
+        "value": "#D4D5E8",
+        "description": "Lightest indigo for subtle fills",
+        "figmaStyle": "Accent/Indigo Wash"
+      }
+    },
+    "neutral": {
+      "dark": {
+        "value": "#4A4F5A",
+        "description": "Body text, paragraphs",
+        "figmaStyle": "Neutral/Dark"
+      },
+      "mid": {
+        "value": "#7A7F8A",
+        "description": "Placeholder text, captions",
+        "figmaStyle": "Neutral/Mid"
+      },
+      "light": {
+        "value": "#B8BCC6",
+        "description": "Borders, rules, disabled states",
+        "figmaStyle": "Neutral/Light"
+      },
+      "lightest": {
+        "value": "#E8E8E8",
+        "description": "Dividers, subtle separators",
+        "figmaStyle": "Neutral/Lightest"
+      }
+    },
+    "background": {
+      "white": {
+        "value": "#FFFFFF",
+        "figmaStyle": "BG/White"
+      },
+      "off-white": {
+        "value": "#F7F5FA",
+        "description": "Alternating section background with purple tint",
+        "figmaStyle": "BG/Off White"
+      },
+      "cream": {
+        "value": "#FAFAFA",
+        "figmaStyle": "BG/Cream"
+      }
+    },
+    "semantic": {
+      "success": { "value": "#2ABFBF", "figmaStyle": "Semantic/Success" },
+      "error": { "value": "#D94B4B", "figmaStyle": "Semantic/Error" },
+      "warning": { "value": "#E8A838", "figmaStyle": "Semantic/Warning" },
+      "info": { "value": "#6B6EA8", "figmaStyle": "Semantic/Info" }
+    }
+  },
+  "typography": {
+    "fontFamily": {
+      "primary": {
+        "value": "Lato",
+        "weights": [300, 400, 700, 900],
+        "description": "All text - headings and body. Clean, medical, trustworthy.",
+        "googleFonts": "https://fonts.google.com/specimen/Lato",
+        "figmaNote": "Install Lato from Google Fonts in Figma"
+      }
+    },
+    "styles": {
+      "display": {
+        "fontFamily": "Lato",
+        "fontWeight": 900,
+        "fontSize": 64,
+        "lineHeight": 72,
+        "letterSpacing": -1.5,
+        "figmaStyle": "Type/Display"
+      },
+      "h1": {
+        "fontFamily": "Lato",
+        "fontWeight": 900,
+        "fontSize": 48,
+        "lineHeight": 56,
+        "letterSpacing": -1,
+        "figmaStyle": "Type/H1"
+      },
+      "h2": {
+        "fontFamily": "Lato",
+        "fontWeight": 700,
+        "fontSize": 36,
+        "lineHeight": 44,
+        "letterSpacing": -0.5,
+        "figmaStyle": "Type/H2"
+      },
+      "h3": {
+        "fontFamily": "Lato",
+        "fontWeight": 700,
+        "fontSize": 24,
+        "lineHeight": 32,
+        "letterSpacing": 0,
+        "figmaStyle": "Type/H3"
+      },
+      "h4": {
+        "fontFamily": "Lato",
+        "fontWeight": 700,
+        "fontSize": 20,
+        "lineHeight": 28,
+        "letterSpacing": 0,
+        "figmaStyle": "Type/H4"
+      },
+      "body-lg": {
+        "fontFamily": "Lato",
+        "fontWeight": 400,
+        "fontSize": 18,
+        "lineHeight": 28,
+        "letterSpacing": 0,
+        "figmaStyle": "Type/Body Large"
+      },
+      "body": {
+        "fontFamily": "Lato",
+        "fontWeight": 400,
+        "fontSize": 16,
+        "lineHeight": 24,
+        "letterSpacing": 0,
+        "figmaStyle": "Type/Body"
+      },
+      "body-sm": {
+        "fontFamily": "Lato",
+        "fontWeight": 400,
+        "fontSize": 14,
+        "lineHeight": 20,
+        "letterSpacing": 0.1,
+        "figmaStyle": "Type/Body Small"
+      },
+      "caption": {
+        "fontFamily": "Lato",
+        "fontWeight": 400,
+        "fontSize": 12,
+        "lineHeight": 16,
+        "letterSpacing": 0.2,
+        "figmaStyle": "Type/Caption"
+      },
+      "button": {
+        "fontFamily": "Lato",
+        "fontWeight": 700,
+        "fontSize": 16,
+        "lineHeight": 24,
+        "letterSpacing": 0.5,
+        "textTransform": "none",
+        "figmaStyle": "Type/Button"
+      },
+      "overline": {
+        "fontFamily": "Lato",
+        "fontWeight": 700,
+        "fontSize": 12,
+        "lineHeight": 16,
+        "letterSpacing": 2,
+        "textTransform": "uppercase",
+        "figmaStyle": "Type/Overline"
+      }
+    }
+  },
+  "spacing": {
+    "unit": 8,
+    "scale": {
+      "0": 0,
+      "1": 4,
+      "2": 8,
+      "3": 12,
+      "4": 16,
+      "5": 20,
+      "6": 24,
+      "8": 32,
+      "10": 40,
+      "12": 48,
+      "16": 64,
+      "20": 80,
+      "24": 96,
+      "32": 128
+    },
+    "sectionPadding": {
+      "vertical": 96,
+      "horizontal": 120
+    }
+  },
+  "grid": {
+    "desktop": {
+      "columns": 12,
+      "gutter": 24,
+      "margin": 120,
+      "maxWidth": 1280,
+      "frameWidth": 1440
+    },
+    "tablet": {
+      "columns": 8,
+      "gutter": 20,
+      "margin": 40,
+      "frameWidth": 768
+    },
+    "mobile": {
+      "columns": 4,
+      "gutter": 16,
+      "margin": 20,
+      "frameWidth": 375
+    }
+  },
+  "borderRadius": {
+    "none": 0,
+    "sm": 4,
+    "md": 8,
+    "lg": 12,
+    "xl": 16,
+    "2xl": 24,
+    "full": 9999
+  },
+  "shadows": {
+    "sm": {
+      "value": "0 1px 3px rgba(107, 63, 160, 0.08)",
+      "figmaStyle": "Shadow/Small"
+    },
+    "md": {
+      "value": "0 4px 12px rgba(107, 63, 160, 0.10)",
+      "figmaStyle": "Shadow/Medium"
+    },
+    "lg": {
+      "value": "0 8px 24px rgba(107, 63, 160, 0.12)",
+      "figmaStyle": "Shadow/Large"
+    },
+    "xl": {
+      "value": "0 16px 48px rgba(107, 63, 160, 0.15)",
+      "figmaStyle": "Shadow/XL"
+    }
+  },
+  "effects": {
+    "blur": {
+      "sm": 4,
+      "md": 8,
+      "lg": 16
+    }
+  },
+  "components": {
+    "button": {
+      "primary": {
+        "bg": "#6B3FA0",
+        "text": "#FFFFFF",
+        "hover": "#5A3488",
+        "radius": 8,
+        "paddingV": 12,
+        "paddingH": 24,
+        "fontSize": 16,
+        "fontWeight": 700
+      },
+      "secondary": {
+        "bg": "transparent",
+        "text": "#6B3FA0",
+        "border": "#6B3FA0",
+        "hover": "#F7F5FA",
+        "radius": 8,
+        "paddingV": 12,
+        "paddingH": 24
+      },
+      "cta": {
+        "bg": "#2ABFBF",
+        "text": "#FFFFFF",
+        "hover": "#22A8A8",
+        "radius": 8,
+        "paddingV": 16,
+        "paddingH": 32,
+        "fontSize": 18,
+        "fontWeight": 700
+      }
+    },
+    "card": {
+      "bg": "#FFFFFF",
+      "border": "#E8DCEF",
+      "radius": 12,
+      "padding": 24,
+      "shadow": "0 4px 12px rgba(107, 63, 160, 0.10)"
+    },
+    "input": {
+      "bg": "#FFFFFF",
+      "border": "#B8BCC6",
+      "borderFocus": "#6B3FA0",
+      "radius": 8,
+      "paddingV": 12,
+      "paddingH": 16,
+      "fontSize": 16
+    },
+    "navbar": {
+      "height": 72,
+      "bg": "#FFFFFF",
+      "shadow": "0 1px 3px rgba(107, 63, 160, 0.08)"
+    }
+  }
+}

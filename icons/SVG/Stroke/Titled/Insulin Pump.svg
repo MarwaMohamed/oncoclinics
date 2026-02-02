@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 22.0.1, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 viewBox="0 0 75 75" style="enable-background:new 0 0 75 75;" xml:space="preserve">
+<style type="text/css">
+	.st0{fill:none;stroke:#000000;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	.st1{fill:#0156FC;stroke:#000000;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	.st2{fill:none;stroke:#000000;stroke-miterlimit:10;}
+	.st3{fill:none;stroke:#000000;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;}
+	
+		.st4{fill:none;stroke:#000000;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:3.5008535,3.5008535;}
+	
+		.st5{fill:none;stroke:#000000;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-dasharray:4;}
+	
+		.st6{fill:none;stroke:#000000;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:3.6616046,3.6616046;}
+	
+		.st7{fill:none;stroke:#000000;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:2.1824632,2.1824632;}
+	.st8{fill:none;stroke:#000000;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:3.820169,3.820169;}
+</style>
+<g id="Insulin_Pump">
+	<g>
+		<path class="st0" d="M44.1463928,67.3259888H8.3696051c-1.6568546,0-3.0000005-1.3431473-3.0000005-3V24.8594475
+			c0-1.6568546,1.3431458-3,3.0000005-3h35.7767868c1.6568527,0,3,1.3431454,3,3v39.4665413
+			C47.1463928,65.9828415,45.8032455,67.3259888,44.1463928,67.3259888z"/>
+		<path class="st0" d="M11.338891,18.8590145v-1.358942c0-1.1045704,0.8954306-2,2-2h7.6361017c1.1045685,0,2,0.8954296,2,2
+			v1.358942"/>
+		<g>
+			<g>
+				<g>
+					<g>
+						<circle class="st0" cx="17.3785973" cy="55.1972961" r="7.3915501"/>
+						<circle class="st0" cx="17.3785973" cy="55.1972961" r="3.502739"/>
+					</g>
+					<g>
+						<line class="st0" x1="17.3785973" y1="47.805748" x2="17.3785973" y2="51.4358406"/>
+						<line class="st0" x1="17.3785973" y1="58.9587517" x2="17.3785973" y2="62.5888443"/>
+					</g>
+					<g>
+						<line class="st0" x1="24.7701473" y1="55.1972961" x2="21.1400547" y2="55.1972961"/>
+						<line class="st0" x1="13.6171408" y1="55.1972961" x2="9.9870472" y2="55.1972961"/>
+					</g>
+				</g>
+				<g>
+					<circle class="st0" cx="32.2680321" cy="51.9564896" r="2.287432"/>
+					<circle class="st0" cx="40.2415161" cy="51.9564896" r="2.287432"/>
+				</g>
+				<g>
+					<circle class="st0" cx="32.2680321" cy="59.3006096" r="2.287432"/>
+					<circle class="st0" cx="40.2415161" cy="59.3006096" r="2.287432"/>
+				</g>
+			</g>
+			<g>
+				<path class="st0" d="M41.5921097,45.3975677H10.9238873c-1.1045694,0-2-0.8954277-2-2V28.5965881c0-1.1045704,0.8954306-2,2-2
+					h30.6682224c1.1045685,0,2,0.8954296,2,2v14.8009796C43.5921097,44.50214,42.6966782,45.3975677,41.5921097,45.3975677z"/>
+				<g>
+					<circle class="st0" cx="34.3413544" cy="35.9970779" r="3.5971131"/>
+					<line class="st0" x1="14.3601503" y1="34.2130775" x2="24.556036" y2="34.2130775"/>
+					<line class="st0" x1="14.0108728" y1="38.2348747" x2="18.6581326" y2="38.2348747"/>
+					<line class="st0" x1="22.3020134" y1="38.1411781" x2="24.556036" y2="38.1411781"/>
+				</g>
+			</g>
+		</g>
+		<path class="st0" d="M68.630394,54.0510406H55.8239326c-0.5522842,0-1-0.4477158-1-1v-23.014595c0-0.5522842,0.4477158-1,1-1
+			H68.630394c0.5522842,0,1,0.4477158,1,1v23.014595C69.630394,53.6033249,69.1826782,54.0510406,68.630394,54.0510406z"/>
+		<g>
+			<path class="st0" d="M57.0240479,25.8056736c0-0.6883163,0.557991-1.2463055,1.2463074-1.2463055h7.91362
+				c0.6883163,0,1.2463074,0.5579891,1.2463074,1.2463055"/>
+			<path class="st0" d="M57.0240479,57.2818108c0,0.6883163,0.557991,1.2463074,1.2463074,1.2463074h7.91362
+				c0.6883163,0,1.2463074-0.557991,1.2463074-1.2463074"/>
+		</g>
+		<path class="st0" d="M66.1037903,20.3993053v-6.2438955c0-3.5795765-2.901825-6.4813967-6.4813995-6.4813967H45.6447983
+			c-6.1504555,0-11.259861,4.4572639-12.2742271,10.3178043"/>
+		<path class="st0" d="M61.8639336,61.6338768c-0.757164,1.9254341-2.6330338,3.2883415-4.8272247,3.2883415h-5.6633263"/>
+		<g>
+			<line class="st0" x1="58.960125" y1="35.0811424" x2="65.4942017" y2="35.0811424"/>
+			<g>
+				<line class="st0" x1="62.2271652" y1="40.3496857" x2="62.2271652" y2="48.0063438"/>
+				<line class="st0" x1="58.9117355" y1="46.0922661" x2="65.5425949" y2="42.2637634"/>
+				<line class="st0" x1="65.5425949" y1="46.0922661" x2="58.9117355" y2="42.2637634"/>
+			</g>
+		</g>
+	</g>
+</g>
+</svg>

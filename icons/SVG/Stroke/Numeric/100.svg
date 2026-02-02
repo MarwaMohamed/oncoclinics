@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 22.0.1, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 viewBox="0 0 75 75" style="enable-background:new 0 0 75 75;" xml:space="preserve">
+<style type="text/css">
+	.st0{fill:none;stroke:#000000;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	.st1{fill:#0156FC;stroke:#000000;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	.st2{fill:none;stroke:#000000;stroke-miterlimit:10;}
+	.st3{fill:none;stroke:#000000;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;}
+	
+		.st4{fill:none;stroke:#000000;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:3.5008535,3.5008535;}
+	
+		.st5{fill:none;stroke:#000000;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-dasharray:4;}
+	
+		.st6{fill:none;stroke:#000000;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:3.6616046,3.6616046;}
+	
+		.st7{fill:none;stroke:#000000;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:2.1824632,2.1824632;}
+	.st8{fill:none;stroke:#000000;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:3.820169,3.820169;}
+</style>
+<g id="Scalpel">
+	<g>
+		<path class="st0" d="M7.6802673,67.8243179l-0.5045881-0.5045853c-2.33143-2.3314285-2.33143-6.1114235,0-8.4428558
+			L43.3591499,22.693409c0.7810478-0.7810497,2.0473785-0.7810497,2.8284264,0l6.1190147,6.1190166
+			c0.7810478,0.7810478,0.7810478,2.0473785,0,2.8284264L16.1231232,67.8243179
+			C13.7916927,70.1557541,10.0116978,70.1557541,7.6802673,67.8243179z"/>
+		<path class="st0" d="M52.5670891,29.0729218l-6.6400108-6.6400108l9.7728004-9.7728014
+			c1.730278-1.7302799,3.7498245-3.1489162,5.9817581-4.2019081l6.2000618-2.9250927
+			C68.839119,5.0814128,69.9185867,6.1608796,69.4668884,7.1183l-2.925087,6.2000623
+			c-1.0529938,2.2319336-2.4716339,4.2514791-4.2019119,5.9817591L52.5670891,29.0729218z"/>
+		<g>
+			<line class="st0" x1="51.2808647" y1="17.4217892" x2="57.5782127" y2="23.7191372"/>
+			<line class="st0" x1="48.6896362" y1="20.0130157" x2="54.9869843" y2="26.3103638"/>
+		</g>
+		<path class="st0" d="M25.5686741,45.335865l13.8098507-13.8098507c1.1289864-1.1289864,2.9594307-1.1289864,4.0884171,0
+			l0.0070457,0.0070438c1.1289825,1.1289864,1.1289825,2.9594307,0,4.0884171L29.664135,49.4313278"/>
+		<line class="st0" x1="40.1403389" y1="34.8596611" x2="37.1987114" y2="37.8012886"/>
+		<path class="st0" d="M45.417099,26.3610954c0,0,2.9239922,0.3790359,3.2218056,3.2218075"/>
+		<path class="st0" d="M43.3555565,28.4226379c0,0,2.9239922,0.3790359,3.2218056,3.2218056"/>
+		<line class="st0" x1="21.0150547" y1="45.3403969" x2="29.6596031" y2="53.9849434"/>
+		<g>
+			<g>
+				<line class="st0" x1="18.3499928" y1="47.8926353" x2="20.7766685" y2="50.319313"/>
+				<line class="st0" x1="15.7413416" y1="50.5012856" x2="18.1680183" y2="52.9279633"/>
+				<line class="st0" x1="13.1326904" y1="53.1099358" x2="15.5593672" y2="55.5366135"/>
+			</g>
+			<g>
+				<line class="st0" x1="24.680687" y1="54.2233315" x2="27.1073647" y2="56.6500092"/>
+				<line class="st0" x1="22.0720367" y1="56.8319817" x2="24.4987144" y2="59.2586594"/>
+				<line class="st0" x1="19.4633865" y1="59.4406319" x2="21.8900623" y2="61.8673096"/>
+			</g>
+		</g>
+		<line class="st0" x1="23.2420235" y1="51.7579765" x2="16.5408478" y2="58.4591522"/>
+		<circle class="st0" cx="12.6199541" cy="62.3800468" r="3.0554006"/>
+		<g>
+			<g>
+				<g>
+					<line class="st0" x1="62.5944138" y1="12.67869" x2="59.1701393" y2="16.1029644"/>
+					<line class="st0" x1="58.543438" y1="13.7641716" x2="63.221035" y2="15.0174055"/>
+					<line class="st0" x1="61.5088539" y1="16.7295856" x2="60.255619" y2="12.0519915"/>
+				</g>
+			</g>
+		</g>
+	</g>
+</g>
+</svg>

@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 22.0.1, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 viewBox="0 0 75 75" style="enable-background:new 0 0 75 75;" xml:space="preserve">
+<style type="text/css">
+	.st0{fill:none;stroke:#000000;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	.st1{fill:#0156FC;stroke:#000000;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	.st2{fill:none;stroke:#000000;stroke-miterlimit:10;}
+	.st3{fill:none;stroke:#000000;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;}
+	
+		.st4{fill:none;stroke:#000000;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:3.5008535,3.5008535;}
+	
+		.st5{fill:none;stroke:#000000;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-dasharray:4;}
+	
+		.st6{fill:none;stroke:#000000;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:3.6616046,3.6616046;}
+	
+		.st7{fill:none;stroke:#000000;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:2.1824632,2.1824632;}
+	.st8{fill:none;stroke:#000000;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:3.820169,3.820169;}
+</style>
+<g id="Medical_Record">
+	<g>
+		<path class="st0" d="M17.4554367,56.093956V14.2423782c0-0.6254845,0.5117855-1.13727,1.13727-1.13727h11.7480145
+			l1.398819-2.0243034h10.13311l1.410202,2.0243034h12.2711143c0.6255531,0,1.1372719,0.5117855,1.1372719,1.13727v5.45895"/>
+		<polygon class="st0" points="49.6948853,24.4226475 49.4569511,17.4620457 56.6161385,24.6212368 		"/>
+		<path class="st0" d="M49.4569511,17.4620457H23.5385189c-0.6280975,0-1.13727,0.5091724-1.13727,1.13727v37.2484169"/>
+		<polyline class="st0" points="26.3102493,36.0504646 27.3533707,37.0340004 29.0117912,35.0669289 		"/>
+		<line class="st0" x1="31.2418575" y1="36.0504646" x2="50.9199333" y2="36.0504646"/>
+		<g>
+			<polyline class="st0" points="26.3102493,39.6541748 27.3533707,40.6377106 29.0117912,38.670639 			"/>
+			<line class="st0" x1="31.2418575" y1="39.6541748" x2="50.9199333" y2="39.6541748"/>
+		</g>
+		<g>
+			<polyline class="st0" points="26.3102493,43.257885 27.3533707,44.2414207 29.0117912,42.2743492 			"/>
+			<line class="st0" x1="31.2418575" y1="43.257885" x2="46.3708534" y2="43.257885"/>
+		</g>
+		<g>
+			<polyline class="st0" points="26.3102493,46.8615952 27.3533707,47.8451309 29.0117912,45.8780594 			"/>
+			<line class="st0" x1="31.2418575" y1="46.8615952" x2="46.3708534" y2="46.8615952"/>
+		</g>
+		<g>
+			<polyline class="st0" points="26.3102493,50.4653053 27.3533707,51.4488411 29.0117912,49.4817696 			"/>
+			<line class="st0" x1="31.2418575" y1="50.4653053" x2="38.4099655" y2="50.4653053"/>
+		</g>
+		<line class="st0" x1="41.6080666" y1="30.2788658" x2="48.7716827" y2="30.2788658"/>
+		<circle class="st0" cx="32.2711182" cy="27.3031826" r="5.3423409"/>
+		<polyline class="st0" points="49.1401901,61.797226 49.1401901,43.4359093 66.2314682,43.4359093 66.2314682,61.797226 		"/>
+		<rect x="54.1006699" y="40.6377106" class="st0" width="7.1703105" height="2.7981994"/>
+		<line class="st0" x1="5.5" y1="63.9191971" x2="69.5" y2="63.9191971"/>
+		<polygon class="st0" points="19.9283314,59.5036964 18.6918716,57.9011307 17.4554119,56.2985649 19.9283314,56.2985649 
+			22.4012527,56.2985649 21.164793,57.9011307 		"/>
+		<line class="st0" x1="26.5827599" y1="59.9723473" x2="48.7716827" y2="59.9723473"/>
+		<path class="st0" d="M8.0513763,49.0336533v-1.614399c0-1.2561951,1.0183458-2.2745399,2.274539-2.2745399h2.322732
+			c1.2561932,0,2.274539,1.0183449,2.274539,2.2745399v12.2924385c0,1.8968544-1.5377026,3.4345551-3.4345541,3.4345551h-0.0027018
+			c-1.8968515,0-3.4345541-1.5377007-3.4345541-3.4345551v-4.0107841"/>
+		<path class="st0" d="M13.7554541,43.4916458c0.0100002-0.0999985,0.0200005-0.2000008,0.0200005-0.3100014
+			c0-1.2599983-1.0300007-2.2899971-2.29-2.2899971s-2.2800007,1.0299988-2.2800007,2.2899971
+			c0,0.1100006,0.0100002,0.2100029,0.0200005,0.3100014"/>
+		<line class="st0" x1="56.6161385" y1="24.6212368" x2="56.6161385" y2="36.6548882"/>
+		<g>
+			<line class="st0" x1="57.6858253" y1="48.8052063" x2="57.6858253" y2="57.0676727"/>
+			<line class="st0" x1="54.108078" y1="55.0021477" x2="61.2635765" y2="50.8707314"/>
+			<line class="st0" x1="61.2635765" y1="55.0021477" x2="54.108078" y2="50.8707314"/>
+		</g>
+		<g>
+			<line class="st0" x1="32.2711182" y1="25.2374744" x2="32.2711182" y2="29.3688927"/>
+			<line class="st0" x1="30.4821644" y1="28.3360844" x2="34.0600739" y2="26.2702827"/>
+			<line class="st0" x1="34.0600739" y1="28.3360844" x2="30.4821644" y2="26.2702827"/>
+		</g>
+	</g>
+</g>
+</svg>
